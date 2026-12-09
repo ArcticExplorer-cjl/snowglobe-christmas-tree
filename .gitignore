@@ -1,0 +1,15 @@
+# 工作记忆与编辑器临时文件
+.workbuddy/
+__pycache__/
+*.py[cod]
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# 旧版未使用的音频（本地可保留，不上传）
+christmas-audio.mp3
+
+# 测试生成文件
+_test_*.html
+cc_check.js

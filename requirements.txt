@@ -1,0 +1,10 @@
+# CRYSTAL CHRISTMAS 的 Python 脚本只使用标准库：
+#   argparse / base64 / json / webbrowser / pathlib
+# 因此没有需要 pip 安装的第三方 Python 包。
+#
+# 3D 和手势识别不是 Python 依赖，而是随项目附带的浏览器端 JS 文件：
+#   - three.r147.min.js          Three.js r147（MIT），生成 HTML 时会被内嵌
+#   - hand-fireworks-runtime.js  MediaPipe Tasks Vision + 手势模型（Apache-2.0），
+#                                打开页面时按相对路径加载，用于摄像头手势烟花
+#
+# 结论：不需要在这里写 numpy / opencv / mediapipe / three 等 Python 包。
